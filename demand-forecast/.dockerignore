@@ -1,0 +1,12 @@
+.venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+notebooks/
+tests/
+api/tests/
+models/backtest/
+web/
+*.zip

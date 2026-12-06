@@ -1,0 +1,171 @@
+{
+  "model_name": "LGBMRegressor",
+  "trained_at": "2026-10-04T17:58:17+00:00",
+  "n_train": 1168,
+  "n_test": 292,
+  "cv_folds": 5,
+  "reference_year": 2009,
+  "target_transform": "log1p",
+  "selection_criterion": "lowest mean cross-validated RMSE on the training split",
+  "metrics": {
+    "mae": 16978.643795356184,
+    "rmse": 28909.75087133497,
+    "r2": 0.8910380506816608,
+    "mape": 10.021679721626258
+  },
+  "cv_metrics": {
+    "mae": 16405.07553807448,
+    "rmse": 26770.422182337148,
+    "r2": 0.8789490133248931,
+    "mape": 9.180297086356386
+  },
+  "comparison": [
+    {
+      "model": "RandomForestRegressor",
+      "is_selected": false,
+      "cv": {
+        "mae": 17234.867698686932,
+        "rmse": 29451.11536105721,
+        "r2": 0.8517443827775288,
+        "mape": 9.824521087276935
+      },
+      "mae": 17151.892121380042,
+      "rmse": 29615.863660106083,
+      "r2": 0.8856503156916395,
+      "mape": 10.160986190058097
+    },
+    {
+      "model": "XGBoostRegressor",
+      "is_selected": false,
+      "cv": {
+        "mae": 15864.243468691537,
+        "rmse": 26893.880135700783,
+        "r2": 0.8769970023737631,
+        "mape": 8.897263509947068
+      },
+      "mae": 16164.45011504709,
+      "rmse": 26143.85634845614,
+      "r2": 0.910890201237039,
+      "mape": 9.710849734979872
+    },
+    {
+      "model": "LGBMRegressor",
+      "is_selected": true,
+      "cv": {
+        "mae": 16405.07553807448,
+        "rmse": 26770.422182337148,
+        "r2": 0.8789490133248931,
+        "mape": 9.180297086356386
+      },
+      "mae": 16978.643795356184,
+      "rmse": 28909.75087133497,
+      "r2": 0.8910380506816608,
+      "mape": 10.021679721626258
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "OverallQual",
+      "label": "Overall Quality",
+      "importance": 0.34593
+    },
+    {
+      "feature": "TotalLivingArea",
+      "label": "Total Living Area (above ground + basement)",
+      "importance": 0.334128
+    },
+    {
+      "feature": "TotalBaths",
+      "label": "Total Bathrooms",
+      "importance": 0.037008
+    },
+    {
+      "feature": "GrLivArea",
+      "label": "Above Ground Living Area",
+      "importance": 0.035851
+    },
+    {
+      "feature": "GarageCars",
+      "label": "Garage Capacity",
+      "importance": 0.035587
+    },
+    {
+      "feature": "LotArea",
+      "label": "Lot Size",
+      "importance": 0.034156
+    },
+    {
+      "feature": "RemodAge",
+      "label": "Years Since Remodel",
+      "importance": 0.024962
+    },
+    {
+      "feature": "HouseAge",
+      "label": "House Age at Sale",
+      "importance": 0.020767
+    },
+    {
+      "feature": "OverallCond",
+      "label": "Overall Condition",
+      "importance": 0.020731
+    },
+    {
+      "feature": "YearBuilt",
+      "label": "Year Built",
+      "importance": 0.020675
+    },
+    {
+      "feature": "TotalBsmtSF",
+      "label": "Total Basement Area",
+      "importance": 0.017049
+    },
+    {
+      "feature": "YearRemodAdd",
+      "label": "Year Remodeled",
+      "importance": 0.014577
+    },
+    {
+      "feature": "CentralAir",
+      "label": "Central Air",
+      "importance": 0.013979
+    },
+    {
+      "feature": "Fireplaces",
+      "label": "Fireplaces",
+      "importance": 0.013674
+    },
+    {
+      "feature": "Neighborhood",
+      "label": "Neighborhood",
+      "importance": 0.013611
+    },
+    {
+      "feature": "KitchenQual",
+      "label": "Kitchen Quality",
+      "importance": 0.012465
+    },
+    {
+      "feature": "BsmtFullBath",
+      "label": "Basement Full Bathrooms",
+      "importance": 0.003252
+    },
+    {
+      "feature": "FullBath",
+      "label": "Full Bathrooms",
+      "importance": 0.001047
+    },
+    {
+      "feature": "HalfBath",
+      "label": "Half Bathrooms",
+      "importance": 0.000554
+    }
+  ],
+  "versions": {
+    "python": "3.12.3",
+    "scikit_learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "pandas": "3.0.2",
+    "numpy": "2.4.4"
+  }
+}

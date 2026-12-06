@@ -1,0 +1,25 @@
+services:
+  backend:
+    build: ./backend
+    container_name: estateai-backend
+    ports:
+      - "8000:8000"          # Swagger UI: http://localhost:8000/docs
+    environment:
+      CORS_ORIGINS: "http://localhost:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: estateai-frontend
+    ports:
+      - "8080:80"            # App: http://localhost:8080
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped

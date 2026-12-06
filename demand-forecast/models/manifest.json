@@ -1,0 +1,22 @@
+{
+  "trained_at": "2026-10-25T22:33:53+00:00",
+  "data_end": "2017-08-15",
+  "models": [
+    "seasonal_naive",
+    "seasonal_mean_4w",
+    "moving_average_28",
+    "prophet",
+    "lightgbm",
+    "hybrid",
+    "ensemble_mean"
+  ],
+  "best_model": "ensemble_mean",
+  "versions": {
+    "python": "3.12.10",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4",
+    "scikit_learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "prophet": "1.5.0"
+  }
+}

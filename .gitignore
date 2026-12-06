@@ -1,0 +1,9 @@
+# course materials and local archives (not part of the projects)
+program.pdf
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

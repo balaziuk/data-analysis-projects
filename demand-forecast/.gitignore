@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+node_modules/
+dist/
+data/raw/*.csv
+data/processed/*
+# 536 KB subset used by tests: kept so tests run without the full Kaggle train.csv
+!data/processed/subset.parquet
+*.zip

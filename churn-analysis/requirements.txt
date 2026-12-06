@@ -1,0 +1,6 @@
+# Training / notebooks (Python 3.12). The API has its own runtime list in api/requirements.txt.
+-r api/requirements.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1
+nbconvert==7.17.2

@@ -1,0 +1,115 @@
+{
+  "customers": 7043,
+  "churn_rate": 0.2654,
+  "avg_tenure": 32.3711,
+  "risk_levels": {
+    "low": 3892,
+    "medium": 2655,
+    "high": 496
+  },
+  "potential_monthly_loss": 138637.2736,
+  "high_risk_monthly_revenue": 41034.85,
+  "threshold": 0.2273,
+  "probability_histogram": [
+    {
+      "from": 0.0,
+      "to": 0.05,
+      "customers": 1714
+    },
+    {
+      "from": 0.05,
+      "to": 0.1,
+      "customers": 832
+    },
+    {
+      "from": 0.1,
+      "to": 0.15,
+      "customers": 652
+    },
+    {
+      "from": 0.15,
+      "to": 0.2,
+      "customers": 466
+    },
+    {
+      "from": 0.2,
+      "to": 0.25,
+      "customers": 393
+    },
+    {
+      "from": 0.25,
+      "to": 0.3,
+      "customers": 343
+    },
+    {
+      "from": 0.3,
+      "to": 0.35,
+      "customers": 371
+    },
+    {
+      "from": 0.35,
+      "to": 0.4,
+      "customers": 314
+    },
+    {
+      "from": 0.4,
+      "to": 0.45,
+      "customers": 263
+    },
+    {
+      "from": 0.45,
+      "to": 0.5,
+      "customers": 258
+    },
+    {
+      "from": 0.5,
+      "to": 0.55,
+      "customers": 258
+    },
+    {
+      "from": 0.55,
+      "to": 0.6,
+      "customers": 283
+    },
+    {
+      "from": 0.6,
+      "to": 0.65,
+      "customers": 197
+    },
+    {
+      "from": 0.65,
+      "to": 0.7,
+      "customers": 203
+    },
+    {
+      "from": 0.7,
+      "to": 0.75,
+      "customers": 176
+    },
+    {
+      "from": 0.75,
+      "to": 0.8,
+      "customers": 183
+    },
+    {
+      "from": 0.8,
+      "to": 0.85,
+      "customers": 105
+    },
+    {
+      "from": 0.85,
+      "to": 0.9,
+      "customers": 32
+    },
+    {
+      "from": 0.9,
+      "to": 0.95,
+      "customers": 0
+    },
+    {
+      "from": 0.95,
+      "to": 1.0,
+      "customers": 0
+    }
+  ]
+}

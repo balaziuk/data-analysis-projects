@@ -1,0 +1,540 @@
+{
+  "generated_at": "2026-10-25T22:33:37+00:00",
+  "best_model": "ensemble_mean",
+  "protocol": {
+    "method": "rolling-origin backtest, TimeSeriesSplit over days, expanding window",
+    "train_start": "2015-06-01",
+    "n_folds": 12,
+    "horizon_days": 28,
+    "test_start": "2016-09-14",
+    "test_end": "2017-08-15",
+    "n_series": 64,
+    "stores": [
+      44,
+      3,
+      51,
+      11,
+      39,
+      38,
+      40,
+      43
+    ],
+    "families": [
+      "GROCERY I",
+      "BEVERAGES",
+      "PRODUCE",
+      "CLEANING",
+      "DAIRY",
+      "BREAD/BAKERY",
+      "MEATS",
+      "LIQUOR,WINE,BEER"
+    ],
+    "scored_rows": "open days without recording gaps",
+    "wape": "sum |error| / sum actual, %",
+    "coverage_80": "share of actuals inside the 80 % interval; calibrated on folds 0-5, measured on folds 6-11"
+  },
+  "folds": [
+    {
+      "k": 0,
+      "test_start": "2016-09-14",
+      "test_end": "2016-10-11"
+    },
+    {
+      "k": 1,
+      "test_start": "2016-10-12",
+      "test_end": "2016-11-08"
+    },
+    {
+      "k": 2,
+      "test_start": "2016-11-09",
+      "test_end": "2016-12-06"
+    },
+    {
+      "k": 3,
+      "test_start": "2016-12-07",
+      "test_end": "2017-01-03"
+    },
+    {
+      "k": 4,
+      "test_start": "2017-01-04",
+      "test_end": "2017-01-31"
+    },
+    {
+      "k": 5,
+      "test_start": "2017-02-01",
+      "test_end": "2017-02-28"
+    },
+    {
+      "k": 6,
+      "test_start": "2017-03-01",
+      "test_end": "2017-03-28"
+    },
+    {
+      "k": 7,
+      "test_start": "2017-03-29",
+      "test_end": "2017-04-25"
+    },
+    {
+      "k": 8,
+      "test_start": "2017-04-26",
+      "test_end": "2017-05-23"
+    },
+    {
+      "k": 9,
+      "test_start": "2017-05-24",
+      "test_end": "2017-06-20"
+    },
+    {
+      "k": 10,
+      "test_start": "2017-06-21",
+      "test_end": "2017-07-18"
+    },
+    {
+      "k": 11,
+      "test_start": "2017-07-19",
+      "test_end": "2017-08-15"
+    }
+  ],
+  "models": [
+    {
+      "model": "ensemble_mean",
+      "kind": "hybrid",
+      "served": true,
+      "mae": 306.3427,
+      "rmse": 653.1968,
+      "wape": 11.8269,
+      "wape_fold_std": 1.6837,
+      "coverage_80": 80.8576,
+      "by_family": {
+        "BEVERAGES": 13.588,
+        "BREAD/BAKERY": 11.115,
+        "CLEANING": 13.658,
+        "DAIRY": 10.042,
+        "GROCERY I": 11.746,
+        "LIQUOR,WINE,BEER": 32.385,
+        "MEATS": 11.637,
+        "PRODUCE": 8.75
+      },
+      "by_horizon": {
+        "1-7": 10.609,
+        "15-21": 12.473,
+        "22-28": 13.964,
+        "8-14": 10.316
+      },
+      "by_fold": [
+        9.976,
+        11.853,
+        12.098,
+        14.475,
+        9.793,
+        13.735,
+        10.425,
+        14.115,
+        12.41,
+        10.876,
+        9.755,
+        12.226
+      ]
+    },
+    {
+      "model": "lightgbm",
+      "kind": "ml",
+      "served": true,
+      "mae": 311.8046,
+      "rmse": 663.4962,
+      "wape": 12.0378,
+      "wape_fold_std": 1.5735,
+      "coverage_80": 83.5178,
+      "by_family": {
+        "BEVERAGES": 13.717,
+        "BREAD/BAKERY": 11.423,
+        "CLEANING": 13.915,
+        "DAIRY": 10.663,
+        "GROCERY I": 11.614,
+        "LIQUOR,WINE,BEER": 36.282,
+        "MEATS": 12.067,
+        "PRODUCE": 9.289
+      },
+      "by_horizon": {
+        "1-7": 10.864,
+        "15-21": 12.594,
+        "22-28": 13.897,
+        "8-14": 10.843
+      },
+      "by_fold": [
+        10.334,
+        11.346,
+        13.102,
+        15.258,
+        11.928,
+        14.387,
+        10.873,
+        12.209,
+        11.618,
+        11.39,
+        9.846,
+        11.826
+      ]
+    },
+    {
+      "model": "lightgbm_recursive",
+      "kind": "ml",
+      "served": false,
+      "mae": 318.2691,
+      "rmse": 672.3996,
+      "wape": 12.2873,
+      "wape_fold_std": 1.5844,
+      "coverage_80": 82.3179,
+      "by_family": {
+        "BEVERAGES": 13.486,
+        "BREAD/BAKERY": 11.516,
+        "CLEANING": 13.898,
+        "DAIRY": 10.938,
+        "GROCERY I": 12.141,
+        "LIQUOR,WINE,BEER": 35.384,
+        "MEATS": 12.485,
+        "PRODUCE": 9.911
+      },
+      "by_horizon": {
+        "1-7": 11.168,
+        "15-21": 12.781,
+        "22-28": 14.181,
+        "8-14": 11.066
+      },
+      "by_fold": [
+        9.838,
+        11.444,
+        11.821,
+        15.366,
+        13.856,
+        14.068,
+        12.305,
+        13.103,
+        11.849,
+        11.131,
+        10.54,
+        11.698
+      ]
+    },
+    {
+      "model": "hybrid_feature",
+      "kind": "hybrid",
+      "served": false,
+      "mae": 322.4951,
+      "rmse": 677.0802,
+      "wape": 12.4505,
+      "wape_fold_std": 2.1587,
+      "coverage_80": 79.8344,
+      "by_family": {
+        "BEVERAGES": 14.353,
+        "BREAD/BAKERY": 11.398,
+        "CLEANING": 14.12,
+        "DAIRY": 10.192,
+        "GROCERY I": 12.742,
+        "LIQUOR,WINE,BEER": 32.776,
+        "MEATS": 11.818,
+        "PRODUCE": 8.934
+      },
+      "by_horizon": {
+        "1-7": 11.135,
+        "15-21": 12.778,
+        "22-28": 14.737,
+        "8-14": 11.202
+      },
+      "by_fold": [
+        10.367,
+        12.349,
+        11.935,
+        15.152,
+        9.765,
+        14.414,
+        10.569,
+        16.468,
+        14.003,
+        11.203,
+        10.312,
+        12.69
+      ]
+    },
+    {
+      "model": "hybrid",
+      "kind": "hybrid",
+      "served": true,
+      "mae": 335.7739,
+      "rmse": 704.8319,
+      "wape": 12.9632,
+      "wape_fold_std": 2.4294,
+      "coverage_80": 79.174,
+      "by_family": {
+        "BEVERAGES": 15.054,
+        "BREAD/BAKERY": 12.088,
+        "CLEANING": 14.534,
+        "DAIRY": 10.456,
+        "GROCERY I": 13.355,
+        "LIQUOR,WINE,BEER": 34.929,
+        "MEATS": 12.171,
+        "PRODUCE": 9.073
+      },
+      "by_horizon": {
+        "1-7": 11.528,
+        "15-21": 13.287,
+        "22-28": 15.5,
+        "8-14": 11.593
+      },
+      "by_fold": [
+        10.489,
+        12.919,
+        12.336,
+        15.21,
+        9.836,
+        14.994,
+        11.095,
+        17.909,
+        15.119,
+        11.512,
+        10.796,
+        13.191
+      ]
+    },
+    {
+      "model": "prophet",
+      "kind": "statistical",
+      "served": true,
+      "mae": 346.0928,
+      "rmse": 733.4392,
+      "wape": 13.3615,
+      "wape_fold_std": 2.3984,
+      "coverage_80": 78.9601,
+      "by_family": {
+        "BEVERAGES": 15.444,
+        "BREAD/BAKERY": 12.433,
+        "CLEANING": 14.948,
+        "DAIRY": 10.999,
+        "GROCERY I": 13.818,
+        "LIQUOR,WINE,BEER": 34.824,
+        "MEATS": 12.573,
+        "PRODUCE": 9.352
+      },
+      "by_horizon": {
+        "1-7": 12.025,
+        "15-21": 14.11,
+        "22-28": 15.469,
+        "8-14": 11.899
+      },
+      "by_fold": [
+        11.103,
+        13.501,
+        12.948,
+        16.094,
+        10.05,
+        14.572,
+        11.627,
+        18.133,
+        15.323,
+        11.639,
+        11.126,
+        14.063
+      ]
+    },
+    {
+      "model": "seasonal_mean_4w",
+      "kind": "baseline",
+      "served": true,
+      "mae": 390.6313,
+      "rmse": 831.9631,
+      "wape": 15.081,
+      "wape_fold_std": 3.2359,
+      "coverage_80": 81.7226,
+      "by_family": {
+        "BEVERAGES": 16.021,
+        "BREAD/BAKERY": 12.154,
+        "CLEANING": 17.921,
+        "DAIRY": 12.941,
+        "GROCERY I": 16.606,
+        "LIQUOR,WINE,BEER": 43.233,
+        "MEATS": 13.613,
+        "PRODUCE": 10.535
+      },
+      "by_horizon": {
+        "1-7": 13.524,
+        "15-21": 15.686,
+        "22-28": 17.711,
+        "8-14": 13.467
+      },
+      "by_fold": [
+        12.367,
+        13.102,
+        13.929,
+        20.415,
+        22.855,
+        15.004,
+        13.18,
+        13.939,
+        13.512,
+        13.555,
+        13.085,
+        15.251
+      ]
+    },
+    {
+      "model": "seasonal_naive",
+      "kind": "baseline",
+      "served": true,
+      "mae": 482.6747,
+      "rmse": 1023.4651,
+      "wape": 18.6345,
+      "wape_fold_std": 5.8736,
+      "coverage_80": 81.7877,
+      "by_family": {
+        "BEVERAGES": 20.108,
+        "BREAD/BAKERY": 15.264,
+        "CLEANING": 22.762,
+        "DAIRY": 16.288,
+        "GROCERY I": 19.178,
+        "LIQUOR,WINE,BEER": 57.264,
+        "MEATS": 17.621,
+        "PRODUCE": 14.11
+      },
+      "by_horizon": {
+        "1-7": 18.134,
+        "15-21": 19.41,
+        "22-28": 19.731,
+        "8-14": 17.299
+      },
+      "by_fold": [
+        12.676,
+        15.614,
+        18.391,
+        21.09,
+        34.79,
+        16.309,
+        23.482,
+        15.506,
+        15.29,
+        14.922,
+        17.152,
+        17.203
+      ]
+    },
+    {
+      "model": "moving_average_28",
+      "kind": "baseline",
+      "served": true,
+      "mae": 584.6608,
+      "rmse": 1124.7695,
+      "wape": 22.5719,
+      "wape_fold_std": 2.111,
+      "coverage_80": 82.7179,
+      "by_family": {
+        "BEVERAGES": 23.601,
+        "BREAD/BAKERY": 18.891,
+        "CLEANING": 21.888,
+        "DAIRY": 20.476,
+        "GROCERY I": 21.891,
+        "LIQUOR,WINE,BEER": 56.179,
+        "MEATS": 25.444,
+        "PRODUCE": 22.453
+      },
+      "by_horizon": {
+        "1-7": 21.955,
+        "15-21": 22.466,
+        "22-28": 23.089,
+        "8-14": 22.786
+      },
+      "by_fold": [
+        23.792,
+        21.909,
+        22.474,
+        21.095,
+        28.207,
+        21.59,
+        21.37,
+        23.275,
+        22.264,
+        21.206,
+        23.769,
+        19.955
+      ]
+    },
+    {
+      "model": "moving_average_7",
+      "kind": "baseline",
+      "served": false,
+      "mae": 597.206,
+      "rmse": 1133.4183,
+      "wape": 23.0562,
+      "wape_fold_std": 3.1934,
+      "coverage_80": 82.5133,
+      "by_family": {
+        "BEVERAGES": 24.49,
+        "BREAD/BAKERY": 19.196,
+        "CLEANING": 23.564,
+        "DAIRY": 20.966,
+        "GROCERY I": 21.601,
+        "LIQUOR,WINE,BEER": 64.75,
+        "MEATS": 25.822,
+        "PRODUCE": 22.87
+      },
+      "by_horizon": {
+        "1-7": 23.068,
+        "15-21": 23.071,
+        "22-28": 22.502,
+        "8-14": 23.576
+      },
+      "by_fold": [
+        23.311,
+        22.516,
+        24.483,
+        20.785,
+        32.478,
+        20.544,
+        22.254,
+        22.641,
+        21.99,
+        21.385,
+        23.349,
+        20.884
+      ]
+    },
+    {
+      "model": "naive",
+      "kind": "baseline",
+      "served": false,
+      "mae": 717.2778,
+      "rmse": 1408.0693,
+      "wape": 27.6918,
+      "wape_fold_std": 4.1113,
+      "coverage_80": 82.504,
+      "by_family": {
+        "BEVERAGES": 27.593,
+        "BREAD/BAKERY": 21.816,
+        "CLEANING": 27.371,
+        "DAIRY": 24.967,
+        "GROCERY I": 25.017,
+        "LIQUOR,WINE,BEER": 60.361,
+        "MEATS": 28.889,
+        "PRODUCE": 33.1
+      },
+      "by_horizon": {
+        "1-7": 26.799,
+        "15-21": 27.343,
+        "22-28": 28.564,
+        "8-14": 28.072
+      },
+      "by_fold": [
+        29.068,
+        28.924,
+        25.622,
+        24.896,
+        38.913,
+        23.731,
+        27.555,
+        30.656,
+        26.135,
+        27.525,
+        24.685,
+        24.773
+      ]
+    }
+  ]
+}

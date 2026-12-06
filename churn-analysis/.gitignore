@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+node_modules/
+dist/
+data/raw/*.csv
+# small public dataset (IBM Telco, ~1 MB): kept so tests run from a clean clone
+!data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+*.zip

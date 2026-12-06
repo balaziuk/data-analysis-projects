@@ -1,0 +1,14 @@
+# Pinned to the versions the artifact was trained with (pickles are version-sensitive).
+fastapi==0.142.2
+uvicorn==0.54.0
+pydantic==2.13.5
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.8.0
+scipy==1.17.1
+xgboost==3.4.1
+lightgbm==4.7.0
+joblib==1.5.3
+# tests
+pytest==9.1.1
+httpx==0.28.1
