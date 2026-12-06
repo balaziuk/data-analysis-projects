@@ -2,7 +2,7 @@
 ===============================
 
 Балазюк Анастасія, ФЕІ-42
-Репозиторій: <ПОСИЛАННЯ НА РЕПОЗИТОРІЙ>
+Репозиторій: https://github.com/balaziuk/data-analysis-projects
 
 - Проєкт 1 — прогноз цін нерухомості (EstateAI), папка estate/, звіт 1
 - Проєкт 2 — прогноз попиту в рітейлі, папка demand-forecast/, звіт 2
@@ -431,7 +431,8 @@ venv, Python 3.12. Залежності в requirements.txt з точними в
 завантажитись на інших версіях бібліотек. У проєктах 2 і 3 є api/requirements.txt для API і кореневий
 requirements.txt, який додає Jupyter і бібліотеки для графіків. Для фронтенду — package-lock.json.
 
-    git clone <ПОСИЛАННЯ НА РЕПОЗИТОРІЙ>
+    git clone https://github.com/balaziuk/data-analysis-projects.git
+    cd data-analysis-projects
     
     # проєкт 1
     cd estate/backend
@@ -495,7 +496,7 @@ UI                   React 18, MUI, Recharts, react-hook-form, zod      React 18
 Питання 23. GitHub-репозиторій
 ------------------------------
 
-Посилання: <ПОСИЛАННЯ НА РЕПОЗИТОРІЙ>
+Посилання: https://github.com/balaziuk/data-analysis-projects
 
 Усі три проєкти в одному репозиторії:
     .
